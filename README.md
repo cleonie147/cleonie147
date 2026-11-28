@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**cleonie147/cleonie147** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student passionate about technology, data, and continuous learning.
 
-Here are some ideas to get you started:
+🌱 **Currently learning:** Python, SQL, MySQL, Pandas, NumPy, and Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 **Interested in:** Data Analysis, Data Visualization, and exploring insights from data.
+
+💻 **Working on:** Improving my programming skills and building hands-on projects.
+
+🚀 **Exploring:** New technologies, real-world projects, and opportunities to grow.
+
+🤝 **Looking to:** Connect with fellow learners, collaborate on projects, and learn from the developer community.
+
+✨ **Fun fact:** I enjoy learning new things and turning what I learn into practical skills.
+
+### Let's Connect!
